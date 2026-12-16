@@ -176,6 +176,24 @@ nav{background:#FFFFFF;border-bottom:2px solid #d4af37;backdrop-filter:none}
 .footer-logo-wrap{display:inline-flex;padding:12px 18px;border-radius:16px;background:#FFFFFF;margin:0 auto 12px;box-shadow:0 12px 28px rgba(0,0,0,.18)}.footer-logo{margin:0}
 footer a{color:#f5c542}
 .pp-card{background:#0a1936;color:#f8fafc;border:2px solid #d4af37}.pp-card h3{color:#f5c542}.pp-card p{color:#cbd5e1}
+
+.inquiry-form{max-width:720px;margin:0 auto;background:#0E224A;border:1.5px solid #1B366B;border-radius:20px;padding:32px;text-align:left}
+.inquiry-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.inquiry-field{display:flex;flex-direction:column;gap:8px}
+.inquiry-field.full{grid-column:1/-1}
+.inquiry-field label{font-size:13px;font-weight:700;color:#f8fafc}
+.inquiry-field label span{font-weight:400;color:#cbd5e1}
+.inquiry-field input,.inquiry-field select,.inquiry-field textarea{width:100%;border:1px solid #1B366B;border-radius:10px;background:#061128;color:#f8fafc;padding:12px 14px;font:inherit;font-size:14px;outline:none;transition:border-color .2s,box-shadow .2s}
+.inquiry-field select{appearance:auto}
+.inquiry-field textarea{resize:vertical;min-height:112px}
+.inquiry-field input::placeholder,.inquiry-field textarea::placeholder{color:#94a3b8}
+.inquiry-field input:focus,.inquiry-field select:focus,.inquiry-field textarea:focus{border-color:#D4AF37;box-shadow:0 0 0 3px rgba(212,175,55,.2)}
+.inquiry-submit{width:100%;margin-top:24px;font-weight:800}
+.inquiry-email{display:block;width:max-content;max-width:100%;margin:16px auto 0;color:#cbd5e1;font-size:13px;text-decoration:underline;text-underline-offset:3px;transition:color .2s}
+.inquiry-email:hover{color:#f5c542}
+.inquiry-notice{display:none;margin:16px 0 0;padding:10px 14px;border-radius:10px;background:rgba(212,175,55,.12);color:#f5c542;font-size:13px;text-align:center}
+.inquiry-notice.show{display:block}
+@media (max-width:860px){.inquiry-form{padding:24px}.inquiry-fields{grid-template-columns:1fr}.inquiry-field.full{grid-column:auto}}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -229,7 +247,18 @@ footer a{color:#f5c542}
   </div>
 </div></section>
 
-<section id="contact" class="contact"><div class="container"><span class="tag">Get in touch</span><h2>Let's build something great together.</h2><p class="lead">Ready to take your business online or have a project to discuss? Let's connect.</p><div class="contact-grid"><div class="cbox"><div class="ic">@</div><div class="lbl">Email</div><a href="mailto:brahmauixdev@gmail.com">brahmauixdev@gmail.com</a></div><div class="cbox"><div class="ic">in</div><div class="lbl">LinkedIn</div><a href="https://www.linkedin.com/in/brahmauixdev" target="_blank" rel="noopener">linkedin.com/in/brahmauixdev</a></div><div class="cbox"><div class="ic">WA</div><div class="lbl">WhatsApp</div><a href="https://wa.me/919938815347" target="_blank" rel="noopener">+91 99388 15347</a></div></div><a href="mailto:brahmauixdev@gmail.com" class="btn btn-primary">Start a Project →</a></div></section>
+<section id="contact" class="contact"><div class="container"><span class="tag">Get in touch</span><h2>Let's build something great together.</h2><p class="lead">Ready to take your business online or have a project to discuss? Let's connect.</p><div class="contact-grid"><div class="cbox"><div class="ic">@</div><div class="lbl">Email</div><a href="mailto:brahmauixdev@gmail.com">brahmauixdev@gmail.com</a></div><div class="cbox"><div class="ic">in</div><div class="lbl">LinkedIn</div><a href="https://www.linkedin.com/in/brahmauixdev" target="_blank" rel="noopener">linkedin.com/in/brahmauixdev</a></div><div class="cbox"><div class="ic">WA</div><div class="lbl">WhatsApp</div><a href="https://wa.me/919938815347" target="_blank" rel="noopener">+91 99388 15347</a></div></div><form class="inquiry-form" id="inquiryForm">
+  <div class="inquiry-fields">
+    <div class="inquiry-field"><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" autocomplete="name" required></div>
+    <div class="inquiry-field"><label for="phone">Phone / WhatsApp Number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+    <div class="inquiry-field"><label for="email">Email Address <span>(optional)</span></label><input id="email" name="email" type="email" autocomplete="email"></div>
+    <div class="inquiry-field"><label for="projectType">Project Type</label><select id="projectType" name="projectType" required><option value="" selected disabled>Select a project type</option><option>Custom Website</option><option>Web &amp; Mobile App</option><option>Showroom / Loyalty CRM App</option><option>UI/UX Design</option><option>Website Redesign &amp; Optimization</option></select></div>
+    <div class="inquiry-field full"><label for="details">Project Details</label><textarea id="details" name="details" rows="4" required></textarea></div>
+  </div>
+  <button type="submit" class="btn btn-primary inquiry-submit">Send Inquiry on WhatsApp →</button>
+  <p class="inquiry-notice" id="inquiryNotice" role="status" aria-live="polite"></p>
+  <a class="inquiry-email" href="mailto:brahmauixdev@gmail.com">Or send via Email instead</a>
+</form></div></section>
 
 <footer><div class="container"><div class="footer-logo-wrap"><img class="footer-logo" src="public/file_0000000037f4821194ab90b988b669f8.png" alt="BrahmaUIXDev — Dev × Design"></div><div>© 2026 Brahmananda Dash · Web &amp; App Developer · UI/UX Designer · <a href="#privacyModal" id="privacyLink">Privacy Policy</a></div></div></footer>
 
@@ -290,4 +319,30 @@ footer a{color:#f5c542}
 })();
 </script>
 
+
+<script>
+(function(){
+  var form=document.getElementById('inquiryForm');
+  var notice=document.getElementById('inquiryNotice');
+  if(!form||!notice){return;}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    var data=new FormData(form);
+    var message=[
+      'Hello Brahmananda, I would like to discuss a project.',
+      '',
+      'Full Name: '+data.get('fullName'),
+      'Phone / WhatsApp: '+data.get('phone'),
+      'Email: '+(data.get('email')||'Not provided'),
+      'Project Type: '+data.get('projectType'),
+      'Project Details: '+data.get('details')
+    ].join('\n');
+    window.open('https://wa.me/919938815347?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+    notice.textContent='Your inquiry is ready to send on WhatsApp.';
+    notice.classList.add('show');
+    window.setTimeout(function(){notice.classList.remove('show');},4500);
+  });
+})();
+</script>
 </body></html>

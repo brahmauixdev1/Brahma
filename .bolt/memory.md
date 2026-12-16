@@ -16,6 +16,8 @@
 - Navy & Gold palette; metallic gold accent `#d4af37` used for borders and pill badges.
 - Hero: two-column layout — text left, `.hero-visual` image card right; portrait photo styled with `object-fit: cover; object-position: center top; border-radius: 22px` inside a 2px solid `#d4af37` card, with bottom-right gold pill badge `6+ YRS • DEV × DESIGN`.
 - Project card previews use browser-frame style (`.browser-shot`) with `object-position: top center` when real screenshots are available; Navy & Gold stylized placeholders otherwise.
+- `#skills`: React.js under Development; Vercel under CMS & Platforms.
+- `#contact`: below `.contact-grid` sits a Navy Blue form card (`#0E224A` bg, `#1B366B` border, 20px radius, 720px max-width, centered) with Full Name, Phone/WhatsApp, Email, Project Type dropdown, Project Details textarea; gold "Send Inquiry on WhatsApp →" submit builds a `wa.me` prefilled-message link (owner's WhatsApp number, on-site public contact); secondary mailto fallback to the owner's email; plus a confirmation notice. Old standalone "Start a Project →" button removed.
 - Must render cleanly on both desktop and mobile; face should stay in frame at all sizes (top-anchored image crops).
 
 ## Decisions, constraints & rationale
@@ -23,6 +25,7 @@
 - Only one image (personal desk portrait) was attached, so Card 1 (Chandan Enterprises) keeps its Navy & Gold preview placeholder instead of a real screenshot.
 - Old café/stand-in hero photo fully removed, including its styling traces.
 - No FYLabs or other extraneous apps in the portfolio — verified clean.
+- Contact form edits were applied via targeted search/replace (not full-file rewrite) to preserve large embedded base64 website preview images in `index.html`; final structural check confirmed embedded image count unchanged.
 
 ## Open questions & assumptions
 
