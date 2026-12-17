@@ -3,8 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Brahmananda Dash — Web &amp; App Developer | UI/UX Designer | BrahmaUIXDev</title>
-<meta name="description" content="Brahmananda Dash — Web &amp; App Developer and UI/UX Designer crafting modern websites and custom applications." />
+<title>BrahmaUIXDev | Web &amp; Mobile App Developer &amp; UI/UX Designer in Odisha</title>
+<meta name="description" content="Brahmananda Dash (BrahmaUIXDev) — Freelance Web &amp; Mobile App Developer and UI/UX Designer in Odisha with 6+ years of experience building high-converting websites, e-commerce stores, and showroom loyalty apps." />
+<meta name="keywords" content="Web Developer in Odisha, App Developer in Puri, UI UX Designer Odisha, Freelance Web Designer Berhampur, Showroom Loyalty App Developer, Custom Software India, BrahmaUIXDev, Brahmananda Dash" />
+<link rel="canonical" href="https://brahmauixdev.vercel.app/" />
 <meta name="google-site-verification" content="6NYnNguoJycrOkQbtEyFSiQS1Fcvf-gvPh1jM3ss6_A" />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -208,26 +210,111 @@ footer a{color:#f5c542}
 .gallery-dot{width:8px;height:8px;padding:0;border:1px solid #f5c542;border-radius:50%;background:transparent;cursor:pointer;transition:background .2s,transform .2s}
 .gallery-dot.active{background:#f5c542;transform:scale(1.25)}
 @media (max-width:600px){.gallery-slide figcaption{bottom:40px;font-size:10px;max-width:calc(100% - 76px);overflow:hidden;text-overflow:ellipsis}.gallery-arrow{width:32px;height:32px;font-size:19px}.gallery-prev{left:10px}.gallery-next{right:10px}}
+
+/* Responsive navy header */
+nav{height:68px;background:rgba(6,17,40,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,175,55,.22)}
+.nav{height:68px;padding:0;position:relative}
+.logo img{width:auto;height:44px;max-width:none}
+.nav-links{display:flex;align-items:center;gap:22px}
+.nav-links a{color:#f8fafc;font-size:13px;font-weight:600}
+.nav-links a:hover{color:#f5c542}
+.nav>.btn-primary{padding:9px 16px!important;font-size:13px!important}
+.menu-toggle,.mobile-menu{display:none}
+.hero-visual img{object-fit:cover;object-position:center 22%;border-radius:22px}
+.faq{background:#0a1936;border-top:1px solid #1b366b;border-bottom:1px solid #1b366b}
+.faq-list{max-width:820px;display:grid;gap:12px}
+.faq-item{border:1px solid #1b366b;border-radius:14px;background:#0e224a;overflow:hidden}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 20px;color:#f8fafc;font-family:'Sora',sans-serif;font-size:15px;font-weight:700;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';color:#f5c542;font-size:22px;font-weight:400;line-height:1}
+.faq-item[open] summary{color:#f5c542;border-bottom:1px solid #1b366b}
+.faq-item[open] summary::after{content:'−'}
+.faq-item p{padding:0 20px 18px;color:#cbd5e1;font-size:14px}
+@media (min-width:768px){.nav-links{display:flex}}
+@media (max-width:767px){
+  nav,.nav{height:60px}
+  .nav{padding:0}
+  .logo img{height:38px}
+  .nav-links,.nav>.btn-primary{display:none}
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:0;background:transparent;color:#f5c542;font-size:29px;line-height:1;cursor:pointer}
+  .mobile-menu{position:absolute;top:60px;left:0;right:0;display:none;flex-direction:column;padding:10px 24px 16px;background:rgba(6,17,40,.98);border-bottom:1px solid rgba(212,175,55,.3);box-shadow:0 18px 30px rgba(0,0,0,.28)}
+  .mobile-menu.open{display:flex}
+  .mobile-menu a{padding:12px 0;color:#f8fafc;border-bottom:1px solid rgba(27,54,107,.7);font-size:14px;font-weight:600}
+  .mobile-menu a:last-child{border-bottom:0}
+  .mobile-menu a:hover{color:#f5c542}
+  .faq-item summary{padding:16px;font-size:14px}
+  .faq-item p{padding:0 16px 16px;font-size:13px}
+}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <!-- Agar aapne .png file upload ki hai toh yeh code dalein: -->
-<link rel="icon" type="image/png" href="public/file_000000001dc082118ff2d9ecc0a6976a.png">
+<link rel="icon" type="image/png" href="public/file_0000000037f4821194ab90b988b669f8.png">
+<link rel="apple-touch-icon" href="public/file_0000000037f4821194ab90b988b669f8.png">
 
-  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta property="og:title" content="BrahmaUIXDev | Web &amp; Mobile App Developer &amp; UI/UX Designer in Odisha">
+  <meta property="og:description" content="Brahmananda Dash (BrahmaUIXDev) — Freelance Web &amp; Mobile App Developer and UI/UX Designer in Odisha with 6+ years of experience building high-converting websites, e-commerce stores, and showroom loyalty apps.">
+  <meta property="og:url" content="https://brahmauixdev.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://brahmauixdev.vercel.app/public/file_0000000037f4821194ab90b988b669f8.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:title" content="BrahmaUIXDev | Web &amp; Mobile App Developer &amp; UI/UX Designer in Odisha">
+  <meta name="twitter:description" content="Brahmananda Dash (BrahmaUIXDev) — Freelance Web &amp; Mobile App Developer and UI/UX Designer in Odisha with 6+ years of experience building high-converting websites, e-commerce stores, and showroom loyalty apps.">
+  <meta name="twitter:image" content="https://brahmauixdev.vercel.app/public/file_0000000037f4821194ab90b988b669f8.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://brahmauixdev.vercel.app/#professionalservice",
+      "name": "BrahmaUIXDev",
+      "url": "https://brahmauixdev.vercel.app/",
+      "description": "Freelance web and mobile app development, UI/UX design, e-commerce websites, and showroom loyalty apps in Odisha and across India.",
+      "founder": {"@id": "https://brahmauixdev.vercel.app/#person"},
+      "telephone": "+91-9938815347",
+      "areaServed": ["Odisha, India", "India"],
+      "sameAs": [
+        "https://chandan-enterprises-app.vercel.app",
+        "https://inspireshi.com",
+        "https://frenzyfruit.in"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://brahmauixdev.vercel.app/#person",
+      "name": "Brahmananda Dash",
+      "alternateName": "BrahmaUIXDev",
+      "jobTitle": "Web & Mobile App Developer & UI/UX Designer",
+      "url": "https://brahmauixdev.vercel.app/",
+      "telephone": "+91-9938815347",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Odisha",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://chandan-enterprises-app.vercel.app",
+        "https://inspireshi.com",
+        "https://frenzyfruit.in"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <nav><div class="container nav">
   <a href="#" class="logo" aria-label="BrahmaUIXDev"><img src="public/file_0000000037f4821194ab90b988b669f8.png" alt="BrahmaUIXDev — Dev × Design"></a>
-  <div class="nav-links"><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#skills">Skills</a><a href="#why">Why Me</a><a href="#contact">Contact</a></div>
+  <div class="nav-links"><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#skills">Skills</a><a href="#why">Why Me</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
   <a href="https://wa.me/919938815347?text=Hi!%20I%20am%20interested%20in%20working%20with%20you." target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 20px;font-size:14px">Hire Me</a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">☰</button>
+  <div class="mobile-menu" id="mobileMenu"><a href="#about">About</a><a href="#skills">Skills</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero"><div class="container hero-grid">
   <div><span class="eyebrow">Available for Websites &amp; Custom Apps</span><h1>Turning your ideas into <em>high-converting</em>, modern websites &amp; apps.</h1><p>Hi, I'm Brahmananda Dash, Founder of BrahmaUIXDev — a Web &amp; App Developer and UI/UX Designer with 6+ years of professional experience crafting stunning, fast, and user-friendly websites and custom web &amp; mobile applications.</p><div class="hero-cta"><a href="#portfolio" class="btn btn-primary">View My Work →</a><a href="https://wa.me/919938815347?text=Hi!%20I%20am%20interested%20in%20working%20with%20you." target="_blank" rel="noopener" class="btn btn-ghost">Hire Me</a></div></div>
-  <div class="hero-visual" aria-label="Brahmananda Dash at his development desk"><img src="public/file_00000000b1c88211876518c5fe639562.png" alt="Brahmananda Dash at his development desk"></div>
+  <div class="hero-visual" aria-label="Brahmananda Dash, founder of BrahmaUIXDev"><img src="public/file_0000000078288211b25b61d4e0b60699.png" alt="Brahmananda Dash, founder of BrahmaUIXDev"></div>
 </div></header>
 
 <section id="about" class="about"><div class="container about-grid">
@@ -277,6 +364,12 @@ footer a{color:#f5c542}
     <div class="why"><div class="n">03</div><h3>Responsive & SEO-Friendly</h3><p>Every website I build is fully optimized for mobile devices, tablets, and search engines.</p></div>
   </div>
 </div></section>
+
+<section id="faq" class="faq"><div class="container"><span class="tag">FAQ</span><h2 class="section-title">Quick answers before we build.</h2><div class="faq-list">
+  <details class="faq-item"><summary>How long does a website or app take?</summary><p>Timelines depend on the scope, number of screens, features, content, and feedback cycle. After a quick discussion, I’ll share a clear delivery plan for your project.</p></details>
+  <details class="faq-item"><summary>Can you build a custom showroom or loyalty app?</summary><p>Yes. I build tailored showroom systems like the Chandan Enterprises app, including live product catalogs, loyalty passes, staff tools, QR scanning, and customer rewards.</p></details>
+  <details class="faq-item"><summary>Do you work with clients outside Puri and Berhampur?</summary><p>Yes. I work with businesses across Puri, Berhampur, Odisha, and anywhere in India through remote-friendly planning, design, and development.</p></details>
+</div></div></section>
 
 <section id="contact" class="contact"><div class="container"><span class="tag">Get in touch</span><h2>Let's build something great together.</h2><p class="lead">Ready to take your business online or have a project to discuss? Let's connect.</p><div class="contact-grid"><div class="cbox"><div class="ic">@</div><div class="lbl">Email</div><a href="mailto:brahmauixdev@gmail.com">brahmauixdev@gmail.com</a></div><div class="cbox"><div class="ic">in</div><div class="lbl">LinkedIn</div><a href="https://www.linkedin.com/in/brahmauixdev" target="_blank" rel="noopener">linkedin.com/in/brahmauixdev</a></div><div class="cbox"><div class="ic">WA</div><div class="lbl">WhatsApp</div><a href="https://wa.me/919938815347" target="_blank" rel="noopener">+91 99388 15347</a></div></div><form class="inquiry-form" id="inquiryForm">
   <div class="inquiry-fields">
@@ -411,6 +504,22 @@ footer a{color:#f5c542}
     });
     showSlide(0);
   });
+})();
+</script>
+
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var menu=document.getElementById('mobileMenu');
+  if(!toggle||!menu){return;}
+  function closeMenu(){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  toggle.addEventListener('click',function(){
+    var open=!menu.classList.contains('open');
+    menu.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+  });
+  menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',closeMenu);});
+  document.addEventListener('keydown',function(event){if(event.key==='Escape'){closeMenu();}});
 })();
 </script>
 </body></html>
